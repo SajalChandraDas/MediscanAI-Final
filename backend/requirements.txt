@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langchain-ollama
+langchain-core
+pytesseract
+pillow
+python-multipart
+transformers
+torch
